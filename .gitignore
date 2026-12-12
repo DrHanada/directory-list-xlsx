@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+.venv/
+venv/
+build/
+dist/
+*.egg-info/

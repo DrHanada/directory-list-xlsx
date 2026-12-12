@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "directory-list-xlsx"
+version = "0.1.0"
+description = "ディレクトリ・ファイル一覧をExcelへ出力するPythonスクリプト"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "XlsxWriter>=3.0",
+]
+
+[project.scripts]
+directory-list-xlsx = "directory_list_xlsx:main"
+
+[tool.setuptools]
+py-modules = ["directory_list_xlsx"]
